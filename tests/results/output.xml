@@ -1,1391 +1,1391 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.2.2 (Python 3.13.2 on win32)" generated="2025-04-22T13:43:39.588597" rpa="false" schemaversion="5">
+<robot generator="Robot 7.2.2 (Python 3.13.2 on win32)" generated="2025-04-22T14:13:56.522050" rpa="false" schemaversion="5">
 <suite id="s1" name="FrontEndPST" source="C:\ProgramData\Jenkins\.jenkins\workspace\daily-contract-pipeline\tests\FrontEndPST.robot">
 <kw name="Open Browser And Maximize" owner="KeyWord" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:43:40.919562" level="INFO">Opening browser 'chrome' to base url 'http://localhost:5173/'.</msg>
+<msg time="2025-04-22T14:13:57.900245" level="INFO">Opening browser 'chrome' to base url 'http://localhost:5173/'.</msg>
 <arg>${BASE_URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:43:40.917315" elapsed="10.287541"/>
+<status status="PASS" start="2025-04-22T14:13:57.898428" elapsed="3.618901"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2025-04-22T13:43:51.207383" elapsed="1.290707"/>
+<status status="PASS" start="2025-04-22T14:14:01.519672" elapsed="1.199832"/>
 </kw>
 <kw name="Set Selenium Speed" owner="SeleniumLibrary">
 <arg>0.2s</arg>
 <doc>Sets the delay that is waited after each Selenium command.</doc>
-<status status="PASS" start="2025-04-22T13:43:52.498444" elapsed="0.001395"/>
+<status status="PASS" start="2025-04-22T14:14:02.720247" elapsed="0.001770"/>
 </kw>
-<status status="PASS" start="2025-04-22T13:43:40.913220" elapsed="11.586919"/>
+<status status="PASS" start="2025-04-22T14:13:57.895715" elapsed="4.826767"/>
 </kw>
 <test id="s1-t1" name="Test Login Employee" line="11">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/Login</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:43:52.501540" elapsed="0.000565"/>
+<status status="PASS" start="2025-04-22T14:14:02.724758" elapsed="0.001256"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:43:52.502730" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:14:02.728530" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:43:52.502386" elapsed="0.306911"/>
+<status status="PASS" start="2025-04-22T14:14:02.726940" elapsed="0.423425"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:43:52.811188" elapsed="0.907348"/>
+<status status="PASS" start="2025-04-22T14:14:03.154083" elapsed="0.549327"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:43:57.627641" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/Login1.png"&gt;&lt;img src="Screenshots/Login/Login1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:07.439491" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/Login1.png"&gt;&lt;img src="Screenshots/Login/Login1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:43:53.719041" elapsed="3.908869"/>
+<status status="PASS" start="2025-04-22T14:14:03.703844" elapsed="3.735837"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:43:57.629122" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:14:07.440408" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:43:57.628316" elapsed="0.576886"/>
+<status status="PASS" start="2025-04-22T14:14:07.440018" elapsed="0.690788"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>Login1.png</arg>
-<status status="PASS" start="2025-04-22T13:43:52.809945" elapsed="5.395577"/>
+<status status="PASS" start="2025-04-22T14:14:03.152798" elapsed="4.978406"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:43:58.207075" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:14:08.132217" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:43:58.206310" elapsed="0.867681"/>
+<status status="PASS" start="2025-04-22T14:14:08.131622" elapsed="0.858294"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:43:59.074996" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:43:59.554911" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:14:08.991112" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:09.489528" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:43:59.074495" elapsed="0.808952"/>
+<status status="PASS" start="2025-04-22T14:14:08.990434" elapsed="0.816235"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:43:59.884461" elapsed="0.440762"/>
+<status status="PASS" start="2025-04-22T14:14:09.808041" elapsed="0.450159"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:00.821286" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/Login2.png"&gt;&lt;img src="Screenshots/Login/Login2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:10.726618" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/Login2.png"&gt;&lt;img src="Screenshots/Login/Login2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:00.325701" elapsed="0.495817"/>
+<status status="PASS" start="2025-04-22T14:14:10.258870" elapsed="0.468065"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:00.822380" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:14:10.727790" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:00.821871" elapsed="0.540211"/>
+<status status="PASS" start="2025-04-22T14:14:10.727349" elapsed="0.563404"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>Login2.png</arg>
-<status status="PASS" start="2025-04-22T13:43:59.883883" elapsed="1.479874"/>
+<status status="PASS" start="2025-04-22T14:14:09.807131" elapsed="1.484422"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:01.366071" elapsed="0.877647"/>
+<status status="PASS" start="2025-04-22T14:14:11.295958" elapsed="1.119870"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:02.537985" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/Login3.png"&gt;&lt;img src="Screenshots/Login/Login3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:12.765591" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/Login3.png"&gt;&lt;img src="Screenshots/Login/Login3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:02.244151" elapsed="0.294093"/>
+<status status="PASS" start="2025-04-22T14:14:12.416474" elapsed="0.349549"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:02.539030" level="INFO">Clicking element 'xpath=/html/body/div/div/div/div[2]'.</msg>
+<msg time="2025-04-22T14:14:12.767272" level="INFO">Clicking element 'xpath=/html/body/div/div/div/div[2]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:02.538568" elapsed="0.569918"/>
+<status status="PASS" start="2025-04-22T14:14:12.766583" elapsed="0.625023"/>
 </kw>
 <arg>xpath=/html/body/div/div/div/div[2]</arg>
 <arg>Login3.png</arg>
-<status status="PASS" start="2025-04-22T13:44:01.364573" elapsed="1.744174"/>
+<status status="PASS" start="2025-04-22T14:14:11.293774" elapsed="2.098304"/>
 </kw>
 <doc>Test Login For Employee</doc>
 <tag>LoginEmployee</tag>
-<status status="PASS" start="2025-04-22T13:43:52.500376" elapsed="10.608672"/>
+<status status="PASS" start="2025-04-22T14:14:02.722848" elapsed="10.669713"/>
 </test>
 <test id="s1-t2" name="Test Function On ProfilePage" line="25">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/ProfilePage</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:44:03.110516" elapsed="0.000692"/>
+<status status="PASS" start="2025-04-22T14:14:13.395355" elapsed="0.001012"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:03.112076" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:14:13.397613" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:44:03.111600" elapsed="0.368568"/>
+<status status="PASS" start="2025-04-22T14:14:13.396930" elapsed="0.490620"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:03.481524" elapsed="0.434586"/>
+<status status="PASS" start="2025-04-22T14:14:13.889447" elapsed="0.442004"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:04.228144" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/ProfilePage/ProfilePage1.png"&gt;&lt;img src="Screenshots/ProfilePage/ProfilePage1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:14.659828" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/ProfilePage/ProfilePage1.png"&gt;&lt;img src="Screenshots/ProfilePage/ProfilePage1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:03.916765" elapsed="0.312455"/>
+<status status="PASS" start="2025-04-22T14:14:14.333712" elapsed="0.329614"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:04.230387" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:14:14.664742" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:04.229748" elapsed="0.539616"/>
+<status status="PASS" start="2025-04-22T14:14:14.663975" elapsed="0.619077"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>ProfilePage1.png</arg>
-<status status="PASS" start="2025-04-22T13:44:03.480829" elapsed="1.288804"/>
+<status status="PASS" start="2025-04-22T14:14:13.888266" elapsed="1.395441"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:04.770379" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:14:15.285054" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:04.769985" elapsed="0.815989"/>
+<status status="PASS" start="2025-04-22T14:14:15.284274" elapsed="0.833415"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:05.587251" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:44:06.058347" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:14:16.119197" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:16.595575" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:05.586583" elapsed="0.772207"/>
+<status status="PASS" start="2025-04-22T14:14:16.118400" elapsed="0.798609"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:06.360825" elapsed="0.433220"/>
+<status status="PASS" start="2025-04-22T14:14:16.918260" elapsed="0.441940"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:07.270952" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/ProfilePage/ProfilePage2.png"&gt;&lt;img src="Screenshots/ProfilePage/ProfilePage2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:17.828119" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/ProfilePage/ProfilePage2.png"&gt;&lt;img src="Screenshots/ProfilePage/ProfilePage2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:06.794770" elapsed="0.476503"/>
+<status status="PASS" start="2025-04-22T14:14:17.360745" elapsed="0.467640"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:07.272394" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:14:17.829218" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:07.271733" elapsed="0.525206"/>
+<status status="PASS" start="2025-04-22T14:14:17.828766" elapsed="0.528979"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>ProfilePage2.png</arg>
-<status status="PASS" start="2025-04-22T13:44:06.359617" elapsed="1.437567"/>
+<status status="PASS" start="2025-04-22T14:14:16.917574" elapsed="1.440447"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:07.798361" elapsed="0.875723"/>
+<status status="PASS" start="2025-04-22T14:14:18.359062" elapsed="0.869939"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:08.971536" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/ProfilePage/ProfilePage3.png"&gt;&lt;img src="Screenshots/ProfilePage/ProfilePage3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:19.525313" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/ProfilePage/ProfilePage3.png"&gt;&lt;img src="Screenshots/ProfilePage/ProfilePage3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:08.674700" elapsed="0.297116"/>
+<status status="PASS" start="2025-04-22T14:14:19.229517" elapsed="0.296005"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:08.972907" level="INFO">Clicking element 'xpath=/html/body/div/div/div/div[2]/div/div[2]/div[1]/div/div[2]/div/div[1]/div/button'.</msg>
+<msg time="2025-04-22T14:14:19.526332" level="INFO">Clicking element 'xpath=/html/body/div/div/div/div[2]/div/div[2]/div[1]/div/div[2]/div/div[1]/div/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:08.972303" elapsed="0.535567"/>
+<status status="PASS" start="2025-04-22T14:14:19.525855" elapsed="0.553684"/>
 </kw>
 <arg>xpath=/html/body/div/div/div/div[2]/div/div[2]/div[1]/div/div[2]/div/div[1]/div/button</arg>
 <arg>ProfilePage3.png</arg>
-<status status="PASS" start="2025-04-22T13:44:07.797572" elapsed="1.710576"/>
+<status status="PASS" start="2025-04-22T14:14:18.358378" elapsed="1.721504"/>
 </kw>
 <doc>Test Function On ProfilePage</doc>
 <tag>ProfilePage_Seenotification</tag>
-<status status="PASS" start="2025-04-22T13:44:03.109683" elapsed="6.398741"/>
+<status status="PASS" start="2025-04-22T14:14:13.393774" elapsed="6.686853"/>
 </test>
 <test id="s1-t3" name="Test Notification Page" line="80">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/NotificationPage</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:44:09.509664" elapsed="0.000518"/>
+<status status="PASS" start="2025-04-22T14:14:20.082695" elapsed="0.000994"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:09.510624" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:14:20.084739" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:44:09.510398" elapsed="0.334211"/>
+<status status="PASS" start="2025-04-22T14:14:20.084221" elapsed="0.379985"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:09.845629" elapsed="0.429832"/>
+<status status="PASS" start="2025-04-22T14:14:20.465414" elapsed="0.433263"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:10.569067" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage1.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:21.188649" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage1.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:10.275944" elapsed="0.294149"/>
+<status status="PASS" start="2025-04-22T14:14:20.900378" elapsed="0.288589"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:10.571721" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:14:21.190168" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:10.570746" elapsed="0.557091"/>
+<status status="PASS" start="2025-04-22T14:14:21.189583" elapsed="0.630608"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>NotificationPage1.png</arg>
-<status status="PASS" start="2025-04-22T13:44:09.845091" elapsed="1.283039"/>
+<status status="PASS" start="2025-04-22T14:14:20.464754" elapsed="1.355748"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:11.128881" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:14:21.821530" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:11.128467" elapsed="0.818741"/>
+<status status="PASS" start="2025-04-22T14:14:21.820904" elapsed="0.790739"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:11.948216" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:44:12.411928" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:14:22.612571" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:23.083705" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:11.947746" elapsed="0.769390"/>
+<status status="PASS" start="2025-04-22T14:14:22.612141" elapsed="0.769421"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:12.718527" elapsed="0.431634"/>
+<status status="PASS" start="2025-04-22T14:14:23.383524" elapsed="0.458001"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:13.612166" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage2.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:24.315285" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage2.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:13.150541" elapsed="0.462047"/>
+<status status="PASS" start="2025-04-22T14:14:23.842023" elapsed="0.473958"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:13.613477" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:14:24.317001" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:13.612952" elapsed="0.566881"/>
+<status status="PASS" start="2025-04-22T14:14:24.316427" elapsed="0.589943"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>NotificationPage2.png</arg>
-<status status="PASS" start="2025-04-22T13:44:12.717683" elapsed="1.462944"/>
+<status status="PASS" start="2025-04-22T14:14:23.382508" elapsed="1.524430"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:14.183275" elapsed="0.896521"/>
+<status status="PASS" start="2025-04-22T14:14:24.909092" elapsed="0.879372"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:15.379033" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage3.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:26.086103" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage3.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:15.080343" elapsed="0.299004"/>
+<status status="PASS" start="2025-04-22T14:14:25.788877" elapsed="0.297454"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:15.380297" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[2]/a'.</msg>
+<msg time="2025-04-22T14:14:26.087079" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[2]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:15.379774" elapsed="0.712768"/>
+<status status="PASS" start="2025-04-22T14:14:26.086711" elapsed="0.718455"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[2]/a</arg>
 <arg>NotificationPage3.png</arg>
-<status status="PASS" start="2025-04-22T13:44:14.181666" elapsed="1.911173"/>
+<status status="PASS" start="2025-04-22T14:14:24.907685" elapsed="1.897807"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div/button</arg>
 <arg>5s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:16.093195" elapsed="0.444551"/>
+<status status="PASS" start="2025-04-22T14:14:26.805816" elapsed="0.438073"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:16.539053" elapsed="0.468670"/>
+<status status="PASS" start="2025-04-22T14:14:27.246117" elapsed="0.436138"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:17.297713" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage4.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:27.958168" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage4.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:17.008170" elapsed="0.290021"/>
+<status status="PASS" start="2025-04-22T14:14:27.682759" elapsed="0.275690"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:17.299269" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div/button'.</msg>
+<msg time="2025-04-22T14:14:27.960381" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:17.298756" elapsed="0.554381"/>
+<status status="PASS" start="2025-04-22T14:14:27.959117" elapsed="0.533338"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div/button</arg>
 <arg>NotificationPage4.png</arg>
-<status status="PASS" start="2025-04-22T13:44:16.538341" elapsed="1.315414"/>
+<status status="PASS" start="2025-04-22T14:14:27.244747" elapsed="1.248244"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[1]/button</arg>
 <arg>5s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:17.854587" elapsed="0.506983"/>
+<status status="PASS" start="2025-04-22T14:14:28.493468" elapsed="0.439909"/>
 </kw>
 <kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:18.363878" level="INFO">Executing JavaScript:
+<msg time="2025-04-22T14:14:28.935500" level="INFO">Executing JavaScript:
 [...document.querySelectorAll("button")].find(b =&gt; b.textContent.includes("ดูเพิ่มเติม")).click()
 Without any arguments.</msg>
 <arg>[...document.querySelectorAll("button")].find(b =&gt; b.textContent.includes("ดูเพิ่มเติม")).click()</arg>
 <doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2025-04-22T13:44:18.362008" elapsed="0.228844"/>
+<status status="PASS" start="2025-04-22T14:14:28.933936" elapsed="0.232883"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-04-22T13:44:19.091970" level="INFO">Slept 500 milliseconds.</msg>
+<msg time="2025-04-22T14:14:29.668360" level="INFO">Slept 500 milliseconds.</msg>
 <arg>0.5s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-04-22T13:44:18.591260" elapsed="0.501002"/>
+<status status="PASS" start="2025-04-22T14:14:29.167270" elapsed="0.501354"/>
 </kw>
 <kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:19.093814" level="INFO">Executing JavaScript:
+<msg time="2025-04-22T14:14:29.669928" level="INFO">Executing JavaScript:
 [...document.querySelectorAll("button")].find(b =&gt; b.textContent.includes("ซ่อนข้อมูล")).click()
 Without any arguments.</msg>
 <arg>[...document.querySelectorAll("button")].find(b =&gt; b.textContent.includes("ซ่อนข้อมูล")).click()</arg>
 <doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2025-04-22T13:44:19.092726" elapsed="0.223478"/>
+<status status="PASS" start="2025-04-22T14:14:29.669030" elapsed="0.232743"/>
 </kw>
 <kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
 <arg>xpath=//button[contains(., "ดูเพิ่มเติม")]</arg>
 <arg>5s</arg>
 <doc>Waits until the element ``locator`` appears on the current page.</doc>
-<status status="PASS" start="2025-04-22T13:44:19.316590" elapsed="0.224642"/>
+<status status="PASS" start="2025-04-22T14:14:29.902765" elapsed="0.243762"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:19.826845" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage6.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:30.413473" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/NotificationPage/NotificationPage6.png"&gt;&lt;img src="Screenshots/NotificationPage/NotificationPage6.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>NotificationPage6.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:19.541721" elapsed="0.285438"/>
+<status status="PASS" start="2025-04-22T14:14:30.147188" elapsed="0.266511"/>
 </kw>
 <doc>Test Notification Page</doc>
 <tag>NotificationPage</tag>
-<status status="PASS" start="2025-04-22T13:44:09.508965" elapsed="10.318654"/>
+<status status="PASS" start="2025-04-22T14:14:20.081541" elapsed="10.332466"/>
 </test>
 <test id="s1-t4" name="Test Load WorkInfo Page" line="112">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/WorkInfo/WorkInfoLoadPage</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:44:19.829628" elapsed="0.000601"/>
+<status status="PASS" start="2025-04-22T14:14:30.415247" elapsed="0.000515"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:19.830706" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:14:30.416230" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:44:19.830478" elapsed="0.405530"/>
+<status status="PASS" start="2025-04-22T14:14:30.416007" elapsed="0.371082"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:20.237425" elapsed="0.436873"/>
+<status status="PASS" start="2025-04-22T14:14:30.788784" elapsed="0.438762"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:20.962085" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:31.559328" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:20.674833" elapsed="0.287543"/>
+<status status="PASS" start="2025-04-22T14:14:31.228817" elapsed="0.330810"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:20.963758" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:14:31.561295" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:20.963106" elapsed="0.568872"/>
+<status status="PASS" start="2025-04-22T14:14:31.560466" elapsed="0.549691"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>WorkInfoLoadPage1.png</arg>
-<status status="PASS" start="2025-04-22T13:44:20.236634" elapsed="1.295773"/>
+<status status="PASS" start="2025-04-22T14:14:30.787794" elapsed="1.322811"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:21.533321" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:14:32.111740" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:21.532811" elapsed="0.799651"/>
+<status status="PASS" start="2025-04-22T14:14:32.111094" elapsed="0.876358"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:22.333830" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:44:22.831476" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:14:32.988577" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:33.462009" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:22.333146" elapsed="0.821906"/>
+<status status="PASS" start="2025-04-22T14:14:32.987940" elapsed="0.816629"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:23.156286" elapsed="0.436228"/>
+<status status="PASS" start="2025-04-22T14:14:33.806651" elapsed="0.437991"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:24.038651" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:34.763424" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:23.593027" elapsed="0.445989"/>
+<status status="PASS" start="2025-04-22T14:14:34.245167" elapsed="0.518599"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:24.040700" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:14:34.765185" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:24.039625" elapsed="0.642490"/>
+<status status="PASS" start="2025-04-22T14:14:34.764280" elapsed="0.604014"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>WorkInfoLoadPage2.png</arg>
-<status status="PASS" start="2025-04-22T13:44:23.155588" elapsed="1.526906"/>
+<status status="PASS" start="2025-04-22T14:14:33.805356" elapsed="1.563373"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:24.683895" elapsed="0.876295"/>
+<status status="PASS" start="2025-04-22T14:14:35.370310" elapsed="0.864015"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:25.873709" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:36.539509" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:25.560640" elapsed="0.313333"/>
+<status status="PASS" start="2025-04-22T14:14:36.234772" elapsed="0.304993"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:25.874681" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
+<msg time="2025-04-22T14:14:36.540728" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:25.874299" elapsed="0.745111"/>
+<status status="PASS" start="2025-04-22T14:14:36.540226" elapsed="0.726228"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a</arg>
 <arg>WorkInfoLoadPage3.png</arg>
-<status status="PASS" start="2025-04-22T13:44:24.682981" elapsed="1.936920"/>
+<status status="PASS" start="2025-04-22T14:14:35.369280" elapsed="1.897435"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:26.620323" level="WARN">Keyword 'Element Text Should Be' found both from a custom library 'SeleniumLibrary' and a standard library 'XML'. The custom keyword is used. To select explicitly, and to get rid of this warning, use either 'SeleniumLibrary.Element Text Should Be' or 'XML.Element Text Should Be'.</msg>
-<msg time="2025-04-22T13:44:26.621725" level="INFO">Verifying element 'xpath=//*[@id="root"]/div/div/div[2]/header/div[1]/div[2]/div/h1' contains exact text 'Work Info'.</msg>
+<msg time="2025-04-22T14:14:37.267003" level="WARN">Keyword 'Element Text Should Be' found both from a custom library 'SeleniumLibrary' and a standard library 'XML'. The custom keyword is used. To select explicitly, and to get rid of this warning, use either 'SeleniumLibrary.Element Text Should Be' or 'XML.Element Text Should Be'.</msg>
+<msg time="2025-04-22T14:14:37.268174" level="INFO">Verifying element 'xpath=//*[@id="root"]/div/div/div[2]/header/div[1]/div[2]/div/h1' contains exact text 'Work Info'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/header/div[1]/div[2]/div/h1</arg>
 <arg>Work Info</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2025-04-22T13:44:26.620491" elapsed="0.606725"/>
+<status status="PASS" start="2025-04-22T14:14:37.267116" elapsed="0.511812"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-04-22T13:44:28.228485" level="INFO">Slept 1 second.</msg>
+<msg time="2025-04-22T14:14:38.780227" level="INFO">Slept 1 second.</msg>
 <arg>1s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-04-22T13:44:27.227730" elapsed="1.000982"/>
+<status status="PASS" start="2025-04-22T14:14:37.779331" elapsed="1.001189"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:28.507033" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:39.068450" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoLoadPage/WorkInfoLoadPage4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoLoadPage4.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:28.229059" elapsed="0.278243"/>
+<status status="PASS" start="2025-04-22T14:14:38.780906" elapsed="0.287950"/>
 </kw>
 <doc>Test Load WorkInfo Page Ready With Navbar And Postion User</doc>
 <tag>WorkInfoLoadPage</tag>
-<status status="PASS" start="2025-04-22T13:44:19.828303" elapsed="8.679390"/>
+<status status="PASS" start="2025-04-22T14:14:30.414462" elapsed="8.654890"/>
 </test>
 <test id="s1-t5" name="Test Submit Work Record Successfully" line="169">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/WorkInfo/WorkInfoSubmitPositive</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:44:28.509445" elapsed="0.000675"/>
+<status status="PASS" start="2025-04-22T14:14:39.070795" elapsed="0.000798"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:28.510806" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:14:39.072631" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:44:28.510463" elapsed="0.425164"/>
+<status status="PASS" start="2025-04-22T14:14:39.072001" elapsed="0.385588"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:28.937341" elapsed="0.434800"/>
+<status status="PASS" start="2025-04-22T14:14:39.458967" elapsed="0.434390"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:29.665105" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:40.215067" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:29.372550" elapsed="0.292772"/>
+<status status="PASS" start="2025-04-22T14:14:39.893990" elapsed="0.321438"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:29.666079" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:14:40.216881" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:29.665650" elapsed="0.558459"/>
+<status status="PASS" start="2025-04-22T14:14:40.216083" elapsed="0.559825"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>WorkInfoSubmitPositive1.png</arg>
-<status status="PASS" start="2025-04-22T13:44:28.936378" elapsed="1.288534"/>
+<status status="PASS" start="2025-04-22T14:14:39.458197" elapsed="1.318352"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:30.226169" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:14:40.777591" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:30.225402" elapsed="0.780334"/>
+<status status="PASS" start="2025-04-22T14:14:40.777019" elapsed="0.963779"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:31.007442" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:44:31.478410" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:14:41.745167" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:42.248903" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:31.006606" elapsed="0.772124"/>
+<status status="PASS" start="2025-04-22T14:14:41.742144" elapsed="0.821995"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:31.780316" elapsed="0.432250"/>
+<status status="PASS" start="2025-04-22T14:14:42.566970" elapsed="0.440363"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:32.685302" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:43.512362" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:32.212927" elapsed="0.472672"/>
+<status status="PASS" start="2025-04-22T14:14:43.008027" elapsed="0.504657"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:32.686567" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:14:43.513814" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:32.686012" elapsed="0.531349"/>
+<status status="PASS" start="2025-04-22T14:14:43.513196" elapsed="0.556799"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>WorkInfoSubmitPositive2.png</arg>
-<status status="PASS" start="2025-04-22T13:44:31.779325" elapsed="1.438394"/>
+<status status="PASS" start="2025-04-22T14:14:42.565382" elapsed="1.504878"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:33.219172" elapsed="0.877279"/>
+<status status="PASS" start="2025-04-22T14:14:44.071534" elapsed="0.854323"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:34.432106" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:45.224848" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:34.096944" elapsed="0.335470"/>
+<status status="PASS" start="2025-04-22T14:14:44.926275" elapsed="0.298837"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:34.433534" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
+<msg time="2025-04-22T14:14:45.226209" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:34.432874" elapsed="0.724060"/>
+<status status="PASS" start="2025-04-22T14:14:45.225598" elapsed="0.771461"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a</arg>
 <arg>WorkInfoSubmitPositive3.png</arg>
-<status status="PASS" start="2025-04-22T13:44:33.218243" elapsed="1.938980"/>
+<status status="PASS" start="2025-04-22T14:14:44.070681" elapsed="1.926636"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:35.158295" elapsed="0.439765"/>
+<status status="PASS" start="2025-04-22T14:14:45.998311" elapsed="0.439066"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:35.872888" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:46.720667" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:35.598499" elapsed="0.274664"/>
+<status status="PASS" start="2025-04-22T14:14:46.437876" elapsed="0.283001"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:35.874140" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select'.</msg>
+<msg time="2025-04-22T14:14:46.721553" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:35.873629" elapsed="0.626659"/>
+<status status="PASS" start="2025-04-22T14:14:46.721187" elapsed="0.597669"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select</arg>
 <arg>WorkInfoSubmitPositive4.png</arg>
-<status status="PASS" start="2025-04-22T13:44:35.157631" elapsed="1.342995"/>
+<status status="PASS" start="2025-04-22T14:14:45.997704" elapsed="1.321477"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:36.502786" elapsed="0.453347"/>
+<status status="PASS" start="2025-04-22T14:14:47.320682" elapsed="0.445412"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:37.285094" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive5.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:48.066934" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive5.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive5.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:36.956806" elapsed="0.328607"/>
+<status status="PASS" start="2025-04-22T14:14:47.766636" elapsed="0.300671"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:37.286377" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select/option[2]'.</msg>
+<msg time="2025-04-22T14:14:48.068688" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select/option[2]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:37.285838" elapsed="0.496332"/>
+<status status="PASS" start="2025-04-22T14:14:48.067895" elapsed="0.483458"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select/option[2]</arg>
 <arg>WorkInfoSubmitPositive5.png</arg>
-<status status="PASS" start="2025-04-22T13:44:36.501213" elapsed="1.281204"/>
+<status status="PASS" start="2025-04-22T14:14:47.319744" elapsed="1.231870"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:37.783079" level="INFO">Typing text '7' into text field 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:48.552338" level="INFO">Typing text '7' into text field 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[2]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[2]/div/input</arg>
 <arg>7</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:37.782697" elapsed="0.779342"/>
+<status status="PASS" start="2025-04-22T14:14:48.551923" elapsed="0.776629"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:38.563362" elapsed="0.436786"/>
+<status status="PASS" start="2025-04-22T14:14:49.330134" elapsed="0.442244"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:39.282118" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive6.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:50.077553" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive6.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive6.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:39.000552" elapsed="0.281966"/>
+<status status="PASS" start="2025-04-22T14:14:49.772910" elapsed="0.305064"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:39.283674" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[4]/button[2]'.</msg>
+<msg time="2025-04-22T14:14:50.078793" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[4]/button[2]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:39.283021" elapsed="0.630072"/>
+<status status="PASS" start="2025-04-22T14:14:50.078396" elapsed="0.597955"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[4]/button[2]</arg>
 <arg>WorkInfoSubmitPositive6.png</arg>
-<status status="PASS" start="2025-04-22T13:44:38.562647" elapsed="1.350826"/>
+<status status="PASS" start="2025-04-22T14:14:49.329174" elapsed="1.347540"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:39.914676" elapsed="0.440453"/>
+<status status="PASS" start="2025-04-22T14:14:50.678145" elapsed="0.443653"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:40.659671" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive7.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:51.437041" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive7.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive7.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:40.355531" elapsed="0.304368"/>
+<status status="PASS" start="2025-04-22T14:14:51.122365" elapsed="0.314957"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:40.660888" level="INFO">Clicking element 'xpath=/html/body/div[2]/div/div[6]/button[1]'.</msg>
+<msg time="2025-04-22T14:14:51.439563" level="INFO">Clicking element 'xpath=/html/body/div[2]/div/div[6]/button[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:40.660299" elapsed="0.557523"/>
+<status status="PASS" start="2025-04-22T14:14:51.437749" elapsed="0.557636"/>
 </kw>
 <arg>xpath=/html/body/div[2]/div/div[6]/button[1]</arg>
 <arg>WorkInfoSubmitPositive7.png</arg>
-<status status="PASS" start="2025-04-22T13:44:39.913946" elapsed="1.304141"/>
+<status status="PASS" start="2025-04-22T14:14:50.677245" elapsed="1.318440"/>
 </kw>
 <kw name="Wait Until Element Contains" owner="SeleniumLibrary">
 <arg>xpath=//h2[@class='swal2-title']</arg>
 <arg>บันทึกสำเร็จ</arg>
 <arg>10s</arg>
 <doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2025-04-22T13:44:41.218407" elapsed="0.441196"/>
+<status status="PASS" start="2025-04-22T14:14:51.996121" elapsed="0.442526"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:41.987689" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive8.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:52.756940" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive8.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoSubmitPositive/WorkInfoSubmitPositive8.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoSubmitPositive8.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:41.660118" elapsed="0.327857"/>
+<status status="PASS" start="2025-04-22T14:14:52.439348" elapsed="0.317805"/>
 </kw>
 <doc>Test Submit Work Record Successfully</doc>
 <tag>WorkInfoSubmitPositive</tag>
-<status status="PASS" start="2025-04-22T13:44:28.508314" elapsed="13.479994"/>
+<status status="PASS" start="2025-04-22T14:14:39.069903" elapsed="13.687543"/>
 </test>
 <test id="s1-t6" name="Test Submit Work With Note" line="195">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/WorkInfo/WorkInfoNoteSubmit</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:44:41.989477" elapsed="0.000465"/>
+<status status="PASS" start="2025-04-22T14:14:52.758707" elapsed="0.000618"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:41.990372" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:14:52.759854" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:44:41.990154" elapsed="0.357359"/>
+<status status="PASS" start="2025-04-22T14:14:52.759600" elapsed="0.411250"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:42.348765" elapsed="0.431609"/>
+<status status="PASS" start="2025-04-22T14:14:53.172951" elapsed="0.432657"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:43.072564" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:53.917116" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:42.780993" elapsed="0.291795"/>
+<status status="PASS" start="2025-04-22T14:14:53.606453" elapsed="0.310906"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:43.076345" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:14:53.918255" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:43.073152" elapsed="0.532786"/>
+<status status="PASS" start="2025-04-22T14:14:53.917771" elapsed="0.556472"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>WorkInfoNoteSubmit1.png</arg>
-<status status="PASS" start="2025-04-22T13:44:42.348061" elapsed="1.258181"/>
+<status status="PASS" start="2025-04-22T14:14:53.171540" elapsed="1.303165"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:43.607085" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:14:54.476077" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:43.606600" elapsed="0.847707"/>
+<status status="PASS" start="2025-04-22T14:14:54.475229" elapsed="0.785177"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:44.455638" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:44:44.937037" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:14:55.261449" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:14:55.724842" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:44.454977" elapsed="0.787898"/>
+<status status="PASS" start="2025-04-22T14:14:55.260907" elapsed="0.789219"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:45.244196" elapsed="0.431949"/>
+<status status="PASS" start="2025-04-22T14:14:56.051523" elapsed="0.436036"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:46.119512" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:56.939929" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:45.676531" elapsed="0.443203"/>
+<status status="PASS" start="2025-04-22T14:14:56.487962" elapsed="0.452221"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:46.120716" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:14:56.941195" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:46.120141" elapsed="0.558382"/>
+<status status="PASS" start="2025-04-22T14:14:56.940601" elapsed="0.533412"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>WorkInfoNoteSubmit2.png</arg>
-<status status="PASS" start="2025-04-22T13:44:45.243510" elapsed="1.435794"/>
+<status status="PASS" start="2025-04-22T14:14:56.050653" elapsed="1.423695"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:46.680717" elapsed="0.861918"/>
+<status status="PASS" start="2025-04-22T14:14:57.475721" elapsed="0.852113"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:47.859366" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:14:58.625578" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:47.543141" elapsed="0.316622"/>
+<status status="PASS" start="2025-04-22T14:14:58.328382" elapsed="0.297628"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:47.860652" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
+<msg time="2025-04-22T14:14:58.626856" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:47.860174" elapsed="0.685309"/>
+<status status="PASS" start="2025-04-22T14:14:58.626352" elapsed="0.685848"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a</arg>
 <arg>WorkInfoNoteSubmit3.png</arg>
-<status status="PASS" start="2025-04-22T13:44:46.679856" elapsed="1.865899"/>
+<status status="PASS" start="2025-04-22T14:14:57.474869" elapsed="1.837622"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:48.547059" elapsed="0.434098"/>
+<status status="PASS" start="2025-04-22T14:14:59.313453" elapsed="0.433120"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:49.294314" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:00.040111" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:48.981734" elapsed="0.312769"/>
+<status status="PASS" start="2025-04-22T14:14:59.747022" elapsed="0.293355"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:49.295513" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select'.</msg>
+<msg time="2025-04-22T14:15:00.041151" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:49.294989" elapsed="0.547789"/>
+<status status="PASS" start="2025-04-22T14:15:00.040691" elapsed="0.555188"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select</arg>
 <arg>WorkInfoNoteSubmit4.png</arg>
-<status status="PASS" start="2025-04-22T13:44:48.546285" elapsed="1.296772"/>
+<status status="PASS" start="2025-04-22T14:14:59.312873" elapsed="1.283315"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:49.844189" elapsed="0.432900"/>
+<status status="PASS" start="2025-04-22T14:15:00.597955" elapsed="0.432397"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:50.562966" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit5.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:01.325022" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit5.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit5.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:50.277613" elapsed="0.285594"/>
+<status status="PASS" start="2025-04-22T14:15:01.030820" elapsed="0.294540"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:50.564149" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select/option[2]'.</msg>
+<msg time="2025-04-22T14:15:01.326409" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select/option[2]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:50.563650" elapsed="0.479381"/>
+<status status="PASS" start="2025-04-22T14:15:01.325852" elapsed="0.482304"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[1]/div/select/option[2]</arg>
 <arg>WorkInfoNoteSubmit5.png</arg>
-<status status="PASS" start="2025-04-22T13:44:49.843469" elapsed="1.199988"/>
+<status status="PASS" start="2025-04-22T14:15:00.596828" elapsed="1.211615"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:51.045100" level="INFO">Typing text '7' into text field 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:15:01.809168" level="INFO">Typing text '7' into text field 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[2]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[1]/div[2]/div/input</arg>
 <arg>7</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:51.044215" elapsed="0.804897"/>
+<status status="PASS" start="2025-04-22T14:15:01.808761" elapsed="0.767858"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:51.850830" level="INFO">Typing text 'ทดสอบการกรอกงานและชั่วโมงทำงานที่ถูกต้อง' into text field 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[2]/div/textarea'.</msg>
+<msg time="2025-04-22T14:15:02.577512" level="INFO">Typing text 'ทดสอบการกรอกงานและชั่วโมงทำงานที่ถูกต้อง' into text field 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[2]/div/textarea'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[2]/div/textarea</arg>
 <arg>ทดสอบการกรอกงานและชั่วโมงทำงานที่ถูกต้อง</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:51.850072" elapsed="0.996597"/>
+<status status="PASS" start="2025-04-22T14:15:02.577068" elapsed="0.957499"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:52.848117" elapsed="0.435902"/>
+<status status="PASS" start="2025-04-22T14:15:03.535755" elapsed="0.468832"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:53.579230" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit6.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:04.287897" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit6.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit6.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:53.284560" elapsed="0.294938"/>
+<status status="PASS" start="2025-04-22T14:15:04.004992" elapsed="0.283201"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:53.580228" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[4]/button[2]'.</msg>
+<msg time="2025-04-22T14:15:04.289152" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[4]/button[2]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:53.579858" elapsed="0.584478"/>
+<status status="PASS" start="2025-04-22T14:15:04.288607" elapsed="0.577210"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/form/div[4]/button[2]</arg>
 <arg>WorkInfoNoteSubmit6.png</arg>
-<status status="PASS" start="2025-04-22T13:44:52.847296" elapsed="1.317551"/>
+<status status="PASS" start="2025-04-22T14:15:03.535061" elapsed="1.331283"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:44:54.167457" elapsed="0.456417"/>
+<status status="PASS" start="2025-04-22T14:15:04.867759" elapsed="0.443196"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:54.930146" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit7.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:05.606189" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit7.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit7.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:54.624317" elapsed="0.306373"/>
+<status status="PASS" start="2025-04-22T14:15:05.311459" elapsed="0.295010"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:54.932166" level="INFO">Clicking element 'xpath=/html/body/div[2]/div/div[6]/button[1]'.</msg>
+<msg time="2025-04-22T14:15:05.607541" level="INFO">Clicking element 'xpath=/html/body/div[2]/div/div[6]/button[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:44:54.931327" elapsed="0.533776"/>
+<status status="PASS" start="2025-04-22T14:15:05.606931" elapsed="0.540988"/>
 </kw>
 <arg>xpath=/html/body/div[2]/div/div[6]/button[1]</arg>
 <arg>WorkInfoNoteSubmit7.png</arg>
-<status status="PASS" start="2025-04-22T13:44:54.165745" elapsed="1.299817"/>
+<status status="PASS" start="2025-04-22T14:15:04.866876" elapsed="1.281447"/>
 </kw>
 <kw name="Wait Until Element Contains" owner="SeleniumLibrary">
 <arg>xpath=//h2[@class='swal2-title']</arg>
 <arg>บันทึกสำเร็จ</arg>
 <arg>10s</arg>
 <doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2025-04-22T13:44:55.465932" elapsed="0.440180"/>
+<status status="PASS" start="2025-04-22T14:15:06.148857" elapsed="0.446520"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:44:56.207371" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit8.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:06.897778" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit8.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit8.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoNoteSubmit8.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:44:55.906675" elapsed="0.301022"/>
+<status status="PASS" start="2025-04-22T14:15:06.596163" elapsed="0.301828"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-04-22T13:45:01.209234" level="INFO">Slept 5 seconds.</msg>
+<msg time="2025-04-22T14:15:11.901740" level="INFO">Slept 5 seconds.</msg>
 <arg>5s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-04-22T13:44:56.208246" elapsed="5.001264"/>
+<status status="PASS" start="2025-04-22T14:15:06.898318" elapsed="5.003714"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:01.212133" elapsed="0.444629"/>
+<status status="PASS" start="2025-04-22T14:15:11.905479" elapsed="0.443770"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:01.937144" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit9.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:12.640356" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit9.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit9.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:01.657247" elapsed="0.280133"/>
+<status status="PASS" start="2025-04-22T14:15:12.349786" elapsed="0.290833"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:01.938198" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[1]/button[2]'.</msg>
+<msg time="2025-04-22T14:15:12.641663" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[1]/button[2]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:01.937751" elapsed="0.659169"/>
+<status status="PASS" start="2025-04-22T14:15:12.641057" elapsed="0.682955"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[1]/button[2]</arg>
 <arg>WorkInfoNoteSubmit9.png</arg>
-<status status="PASS" start="2025-04-22T13:45:01.210145" elapsed="1.387158"/>
+<status status="PASS" start="2025-04-22T14:15:11.902614" elapsed="1.421765"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:02.598676" elapsed="0.439775"/>
+<status status="PASS" start="2025-04-22T14:15:13.325664" elapsed="0.447486"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:03.330009" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit10.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:14.056871" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit10.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit10.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:03.038839" elapsed="0.291456"/>
+<status status="PASS" start="2025-04-22T14:15:13.773637" elapsed="0.283466"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:03.331279" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div[1]/div[2]/button'.</msg>
+<msg time="2025-04-22T14:15:14.057916" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div[1]/div[2]/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:03.330764" elapsed="0.704686"/>
+<status status="PASS" start="2025-04-22T14:15:14.057514" elapsed="0.596041"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div[1]/div[2]/button</arg>
 <arg>WorkInfoNoteSubmit10.png</arg>
-<status status="PASS" start="2025-04-22T13:45:02.597898" elapsed="1.437943"/>
+<status status="PASS" start="2025-04-22T14:15:13.324877" elapsed="1.329048"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:04.427913" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit11.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit11.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:14.963016" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit11.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoNoteSubmit/WorkInfoNoteSubmit11.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoNoteSubmit11.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:04.036296" elapsed="0.391974"/>
+<status status="PASS" start="2025-04-22T14:15:14.654439" elapsed="0.308909"/>
 </kw>
 <doc>Test Submit Work With Note</doc>
 <tag>WorkInfoNoteSubmit</tag>
-<status status="PASS" start="2025-04-22T13:44:41.988768" elapsed="22.439979"/>
+<status status="PASS" start="2025-04-22T14:14:52.757964" elapsed="22.205816"/>
 </test>
 <test id="s1-t7" name="Test Switch To Work History Tab" line="230">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/WorkInfo/WorkInfoTabSwitchHistory</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:45:04.431449" elapsed="0.001127"/>
+<status status="PASS" start="2025-04-22T14:15:14.966012" elapsed="0.000932"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:04.433705" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:15:14.968034" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:45:04.433095" elapsed="0.784739"/>
+<status status="PASS" start="2025-04-22T14:15:14.967465" elapsed="0.441602"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:05.220479" elapsed="0.579149"/>
+<status status="PASS" start="2025-04-22T14:15:15.410271" elapsed="0.436415"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:06.208255" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:16.147016" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:05.800330" elapsed="0.408270"/>
+<status status="PASS" start="2025-04-22T14:15:15.847301" elapsed="0.299984"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:06.209850" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:15:16.148268" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:06.209175" elapsed="0.821644"/>
+<status status="PASS" start="2025-04-22T14:15:16.147715" elapsed="0.561908"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>WorkInfoTabSwitchHistory1.png</arg>
-<status status="PASS" start="2025-04-22T13:45:05.218830" elapsed="1.812428"/>
+<status status="PASS" start="2025-04-22T14:15:15.409562" elapsed="1.300464"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:07.032710" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:15:16.710959" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:07.031917" elapsed="0.828673"/>
+<status status="PASS" start="2025-04-22T14:15:16.710421" elapsed="0.817771"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:07.861604" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:45:08.349846" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:15:17.529747" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:15:18.005741" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:07.861123" elapsed="0.818016"/>
+<status status="PASS" start="2025-04-22T14:15:17.528953" elapsed="0.822752"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:08.681148" elapsed="0.436750"/>
+<status status="PASS" start="2025-04-22T14:15:18.353989" elapsed="0.445069"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:09.599705" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:19.255615" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:09.118401" elapsed="0.481726"/>
+<status status="PASS" start="2025-04-22T14:15:18.799594" elapsed="0.456319"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:09.601133" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:15:19.256649" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:09.600598" elapsed="0.541828"/>
+<status status="PASS" start="2025-04-22T14:15:19.256252" elapsed="0.536167"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>WorkInfoTabSwitchHistory2.png</arg>
-<status status="PASS" start="2025-04-22T13:45:08.680048" elapsed="1.462775"/>
+<status status="PASS" start="2025-04-22T14:15:18.352565" elapsed="1.440155"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:10.144542" elapsed="0.852996"/>
+<status status="PASS" start="2025-04-22T14:15:19.794073" elapsed="0.859848"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:11.350530" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:20.948446" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:10.998229" elapsed="0.352727"/>
+<status status="PASS" start="2025-04-22T14:15:20.654349" elapsed="0.294368"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:11.353635" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
+<msg time="2025-04-22T14:15:20.949634" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:11.351614" elapsed="0.764160"/>
+<status status="PASS" start="2025-04-22T14:15:20.949118" elapsed="0.818352"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a</arg>
 <arg>WorkInfoTabSwitchHistory3.png</arg>
-<status status="PASS" start="2025-04-22T13:45:10.143448" elapsed="1.972664"/>
+<status status="PASS" start="2025-04-22T14:15:19.793114" elapsed="1.974883"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-04-22T13:45:13.117591" level="INFO">Slept 1 second.</msg>
+<msg time="2025-04-22T14:15:22.769690" level="INFO">Slept 1 second.</msg>
 <arg>1s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-04-22T13:45:12.116524" elapsed="1.001262"/>
+<status status="PASS" start="2025-04-22T14:15:21.768609" elapsed="1.001271"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:13.118434" level="INFO">Clicking button 'xpath=//button[normalize-space(text())='ประวัติการบันทึก']'.</msg>
+<msg time="2025-04-22T14:15:22.770533" level="INFO">Clicking button 'xpath=//button[normalize-space(text())='ประวัติการบันทึก']'.</msg>
 <arg>xpath=//button[normalize-space(text())='ประวัติการบันทึก']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:13.118099" elapsed="1.450824"/>
+<status status="PASS" start="2025-04-22T14:15:22.770202" elapsed="1.323441"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:14.881966" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:24.438904" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTabSwitchHistory/WorkInfoTabSwitchHistory4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoTabSwitchHistory4.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:14.569374" elapsed="0.312854"/>
+<status status="PASS" start="2025-04-22T14:15:24.094158" elapsed="0.344992"/>
 </kw>
 <doc>Test Switch To Work History Tab</doc>
 <tag>WorkInfoTabSwitchHistory</tag>
-<status status="PASS" start="2025-04-22T13:45:04.429815" elapsed="10.452776"/>
+<status status="PASS" start="2025-04-22T14:15:14.964854" elapsed="9.474625"/>
 </test>
 <test id="s1-t8" name="Test Show Record Details In History" line="252">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/WorkInfo/WorkInfoHistoryDetails</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:45:14.883995" elapsed="0.000542"/>
+<status status="PASS" start="2025-04-22T14:15:24.440685" elapsed="0.000452"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:14.885091" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:15:24.441701" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:45:14.884765" elapsed="0.436320"/>
+<status status="PASS" start="2025-04-22T14:15:24.441369" elapsed="0.377753"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:15.322749" elapsed="0.434666"/>
+<status status="PASS" start="2025-04-22T14:15:24.820239" elapsed="0.432662"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:16.041640" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:25.544747" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:15.757777" elapsed="0.284114"/>
+<status status="PASS" start="2025-04-22T14:15:25.253348" elapsed="0.291651"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:16.042794" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:15:25.545878" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:16.042282" elapsed="0.524394"/>
+<status status="PASS" start="2025-04-22T14:15:25.545389" elapsed="0.557128"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>WorkInfoHistoryDetails1.png</arg>
-<status status="PASS" start="2025-04-22T13:45:15.321717" elapsed="1.245329"/>
+<status status="PASS" start="2025-04-22T14:15:24.819617" elapsed="1.283250"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:16.568167" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:15:26.103819" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:16.567518" elapsed="0.798990"/>
+<status status="PASS" start="2025-04-22T14:15:26.103262" elapsed="0.809280"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:17.367466" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:45:17.843417" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:15:26.914082" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:15:27.395929" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:17.367015" elapsed="0.783339"/>
+<status status="PASS" start="2025-04-22T14:15:26.913132" elapsed="0.785643"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:18.151939" elapsed="0.435867"/>
+<status status="PASS" start="2025-04-22T14:15:27.700260" elapsed="0.442019"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:19.042611" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:28.570756" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:18.588199" elapsed="0.454682"/>
+<status status="PASS" start="2025-04-22T14:15:28.142757" elapsed="0.428234"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:19.043844" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:15:28.572282" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:19.043281" elapsed="0.530657"/>
+<status status="PASS" start="2025-04-22T14:15:28.571431" elapsed="0.533685"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>WorkInfoHistoryDetails2.png</arg>
-<status status="PASS" start="2025-04-22T13:45:18.151057" elapsed="1.423132"/>
+<status status="PASS" start="2025-04-22T14:15:27.699369" elapsed="1.406389"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:19.576662" elapsed="0.852163"/>
+<status status="PASS" start="2025-04-22T14:15:29.108203" elapsed="0.855048"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:20.738815" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:30.252152" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:20.429258" elapsed="0.309787"/>
+<status status="PASS" start="2025-04-22T14:15:29.963663" elapsed="0.288683"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:20.739860" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
+<msg time="2025-04-22T14:15:30.253127" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:20.739434" elapsed="0.743979"/>
+<status status="PASS" start="2025-04-22T14:15:30.252648" elapsed="0.707410"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a</arg>
 <arg>WorkInfoHistoryDetails3.png</arg>
-<status status="PASS" start="2025-04-22T13:45:19.575423" elapsed="1.908388"/>
+<status status="PASS" start="2025-04-22T14:15:29.106995" elapsed="1.853335"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-04-22T13:45:22.485062" level="INFO">Slept 1 second.</msg>
+<msg time="2025-04-22T14:15:31.961653" level="INFO">Slept 1 second.</msg>
 <arg>1s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-04-22T13:45:21.484263" elapsed="1.001060"/>
+<status status="PASS" start="2025-04-22T14:15:30.960689" elapsed="1.001253"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:22.486224" level="INFO">Clicking button 'xpath=//button[normalize-space(text())='ประวัติการบันทึก']'.</msg>
+<msg time="2025-04-22T14:15:31.962690" level="INFO">Clicking button 'xpath=//button[normalize-space(text())='ประวัติการบันทึก']'.</msg>
 <arg>xpath=//button[normalize-space(text())='ประวัติการบันทึก']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:22.485761" elapsed="1.277461"/>
+<status status="PASS" start="2025-04-22T14:15:31.962308" elapsed="1.288166"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:23.764424" elapsed="0.436647"/>
+<status status="PASS" start="2025-04-22T14:15:33.253964" elapsed="0.434758"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:24.509627" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:33.962139" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:24.201541" elapsed="0.308315"/>
+<status status="PASS" start="2025-04-22T14:15:33.689072" elapsed="0.273297"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:24.510725" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div[1]/div[2]/button'.</msg>
+<msg time="2025-04-22T14:15:33.963037" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div[1]/div[2]/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:24.510229" elapsed="0.554253"/>
+<status status="PASS" start="2025-04-22T14:15:33.962676" elapsed="0.582316"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[2]/div/div[2]/div[2]/div[1]/div[2]/button</arg>
 <arg>WorkInfoHistoryDetails4.png</arg>
-<status status="PASS" start="2025-04-22T13:45:23.763739" elapsed="1.301029"/>
+<status status="PASS" start="2025-04-22T14:15:33.252680" elapsed="1.292647"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:25.349122" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails5.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:34.827652" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails5.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoHistoryDetails/WorkInfoHistoryDetails5.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoHistoryDetails5.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:25.065119" elapsed="0.284279"/>
+<status status="PASS" start="2025-04-22T14:15:34.545703" elapsed="0.282137"/>
 </kw>
 <doc>Test Show Record Details In History</doc>
 <tag>WorkInfoHistoryDetails</tag>
-<status status="PASS" start="2025-04-22T13:45:14.883143" elapsed="10.466950"/>
+<status status="PASS" start="2025-04-22T14:15:24.439973" elapsed="10.388121"/>
 </test>
 <test id="s1-t9" name="Test Show Tooltip Guidance" line="275">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/results/Screenshots/WorkInfo/WorkInfoTooltipUI</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-04-22T13:45:25.351540" elapsed="0.000596"/>
+<status status="PASS" start="2025-04-22T14:15:34.829166" elapsed="0.000429"/>
 </kw>
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:25.354809" level="INFO">Opening url 'http://localhost:5173/'</msg>
+<msg time="2025-04-22T14:15:34.830021" level="INFO">Opening url 'http://localhost:5173/'</msg>
 <arg>${BASE_URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-04-22T13:45:25.352437" elapsed="0.437974"/>
+<status status="PASS" start="2025-04-22T14:15:34.829806" elapsed="0.370446"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:25.791590" elapsed="0.431695"/>
+<status status="PASS" start="2025-04-22T14:15:35.201963" elapsed="0.431957"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:26.510906" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:35.920528" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI1.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:26.223666" elapsed="0.287547"/>
+<status status="PASS" start="2025-04-22T14:15:35.634643" elapsed="0.286201"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:26.512255" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
+<msg time="2025-04-22T14:15:35.921917" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div/div[1]'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:26.511633" elapsed="0.534035"/>
+<status status="PASS" start="2025-04-22T14:15:35.921291" elapsed="0.531078"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div/div[1]</arg>
 <arg>WorkInfoTooltipUI1.png</arg>
-<status status="PASS" start="2025-04-22T13:45:25.790920" elapsed="1.255042"/>
+<status status="PASS" start="2025-04-22T14:15:35.201103" elapsed="1.251554"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:27.046855" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
+<msg time="2025-04-22T14:15:36.453353" level="INFO">Typing text '20240008' into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input'.</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[1]/div/input</arg>
 <arg>20240008</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:27.046351" elapsed="0.801644"/>
+<status status="PASS" start="2025-04-22T14:15:36.452977" elapsed="0.796299"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:27.848927" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
-<msg time="2025-04-22T13:45:28.324748" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2025-04-22T14:15:37.250490" level="INFO">Typing password into text field 'xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input'.</msg>
+<msg time="2025-04-22T14:15:37.724839" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/div[2]/div/input</arg>
 <arg>123456</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:27.848437" elapsed="0.786792"/>
+<status status="PASS" start="2025-04-22T14:15:37.249899" elapsed="0.793893"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:28.637574" elapsed="0.434133"/>
+<status status="PASS" start="2025-04-22T14:15:38.045378" elapsed="0.438306"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:29.524845" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:38.969453" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI2.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:29.072070" elapsed="0.453072"/>
+<status status="PASS" start="2025-04-22T14:15:38.484161" elapsed="0.485779"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:29.525953" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
+<msg time="2025-04-22T14:15:38.970957" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div/div[2]/form/button'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:29.525431" elapsed="0.531941"/>
+<status status="PASS" start="2025-04-22T14:15:38.970388" elapsed="0.534442"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div/div[2]/form/button</arg>
 <arg>WorkInfoTooltipUI2.png</arg>
-<status status="PASS" start="2025-04-22T13:45:28.636095" elapsed="1.421630"/>
+<status status="PASS" start="2025-04-22T14:15:38.044542" elapsed="1.460669"/>
 </kw>
 <kw name="Click And Capture" owner="KeyWord">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${locator}</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:30.059092" elapsed="0.852111"/>
+<status status="PASS" start="2025-04-22T14:15:39.506464" elapsed="0.853937"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:31.237914" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:40.663802" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI3.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>${filename}</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:30.911807" elapsed="0.326305"/>
+<status status="PASS" start="2025-04-22T14:15:40.360949" elapsed="0.303076"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:31.238833" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
+<msg time="2025-04-22T14:15:40.664801" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a'.</msg>
 <arg>${locator}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:31.238434" elapsed="0.704283"/>
+<status status="PASS" start="2025-04-22T14:15:40.664370" elapsed="0.739196"/>
 </kw>
 <arg>xpath=//*[@id="root"]/div/div/div[1]/nav/div/div/div[2]/div[3]/a</arg>
 <arg>WorkInfoTooltipUI3.png</arg>
-<status status="PASS" start="2025-04-22T13:45:30.058223" elapsed="1.885060"/>
+<status status="PASS" start="2025-04-22T14:15:39.505640" elapsed="1.898463"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>css=svg.lucide.lucide-circle-alert</arg>
 <arg>timeout=10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-04-22T13:45:31.943812" elapsed="0.445811"/>
+<status status="PASS" start="2025-04-22T14:15:41.404665" elapsed="0.467691"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:32.390593" level="INFO">Clicking element 'css=svg.lucide.lucide-circle-alert'.</msg>
+<msg time="2025-04-22T14:15:41.873194" level="INFO">Clicking element 'css=svg.lucide.lucide-circle-alert'.</msg>
 <arg>css=svg.lucide.lucide-circle-alert</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-04-22T13:45:32.390092" elapsed="0.564465"/>
+<status status="PASS" start="2025-04-22T14:15:41.872775" elapsed="0.552765"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-04-22T13:45:33.955869" level="INFO">Slept 1 second.</msg>
+<msg time="2025-04-22T14:15:43.427023" level="INFO">Slept 1 second.</msg>
 <arg>1s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-04-22T13:45:32.954946" elapsed="1.001158"/>
+<status status="PASS" start="2025-04-22T14:15:42.425951" elapsed="1.001355"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-04-22T13:45:34.254017" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-04-22T14:15:43.705496" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI4.png"&gt;&lt;img src="Screenshots/WorkInfo/WorkInfoTooltipUI/WorkInfoTooltipUI4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <arg>WorkInfoTooltipUI4.png</arg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-04-22T13:45:33.956491" elapsed="0.297798"/>
+<status status="PASS" start="2025-04-22T14:15:43.427744" elapsed="0.277986"/>
 </kw>
 <doc>Test Show Tooltip Guidance</doc>
 <tag>WorkInfoTooltipUI</tag>
-<status status="PASS" start="2025-04-22T13:45:25.350709" elapsed="8.903919"/>
+<status status="PASS" start="2025-04-22T14:15:34.828527" elapsed="8.877616"/>
 </test>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2025-04-22T13:45:34.257290" elapsed="3.306385"/>
+<status status="PASS" start="2025-04-22T14:15:43.709062" elapsed="2.933955"/>
 </kw>
-<status status="PASS" start="2025-04-22T13:43:39.594363" elapsed="117.969785"/>
+<status status="PASS" start="2025-04-22T14:13:56.528854" elapsed="110.114354"/>
 </suite>
 <statistics>
 <total>
@@ -1407,6 +1407,6 @@ Without any arguments.</msg>
 </suite>
 </statistics>
 <errors>
-<msg time="2025-04-22T13:44:26.620323" level="WARN">Keyword 'Element Text Should Be' found both from a custom library 'SeleniumLibrary' and a standard library 'XML'. The custom keyword is used. To select explicitly, and to get rid of this warning, use either 'SeleniumLibrary.Element Text Should Be' or 'XML.Element Text Should Be'.</msg>
+<msg time="2025-04-22T14:14:37.267003" level="WARN">Keyword 'Element Text Should Be' found both from a custom library 'SeleniumLibrary' and a standard library 'XML'. The custom keyword is used. To select explicitly, and to get rid of this warning, use either 'SeleniumLibrary.Element Text Should Be' or 'XML.Element Text Should Be'.</msg>
 </errors>
 </robot>
